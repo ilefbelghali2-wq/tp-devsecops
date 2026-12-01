@@ -122,6 +122,8 @@ jobs:
           path: trivy-report.json
 
       # Test Docker image
+            # Test Docker image
+
       - name: Test Docker image locally
         run: |
           docker run -d --name democyber-test -p 8080:8080 "$DOCKER_IMAGE_NAME"
